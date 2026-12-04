@@ -50,3 +50,7 @@ Python, Streamlit, PyTorch / torchvision (ResNet50), scikit-learn (DBSCAN), Pill
 The 12 photos in `sample_photos/` are from Katherine Mironova's own collection. The public demo
 uses resized copies with EXIF, including location data, removed. See
 [`sample_photos/CREDITS.md`](sample_photos/CREDITS.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
