@@ -50,3 +50,7 @@ Python, Streamlit, PyTorch / torchvision (ResNet50), scikit-learn (DBSCAN), Pill
 Снимки в `sample_photos/` — из личной коллекции Katherine Mironova. Для демо они
 уменьшены и сохранены без геометок; подробности — в
 [`sample_photos/CREDITS.md`](sample_photos/CREDITS.md).
+
+## Лицензия
+
+MIT, см. [LICENSE](LICENSE).
